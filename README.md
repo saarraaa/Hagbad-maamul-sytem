@@ -1,4 +1,4 @@
-# Hagbad-Maamul (MVP)
+# Hagbad-Maamul
 Waxaad u baahan tahay: XAMPP (PHP 8+, MySQL/MariaDB) iyo internet (Bootstrap iyo icons).
 
 1. Ku rid galka `hagbad-maamul` gudaha `xampp/htdocs/`.
