@@ -1,0 +1,29 @@
+:root{--sea:#0d4f4b;--gold:#e0a526;--mist:#eef4f3}
+body{background:var(--mist);color:#132f2d}
+h1{font-size:1.6rem;margin-bottom:1rem}h2{font-size:1.1rem}
+.panel{background:#fff;border:1px solid #d5e3e1;border-radius:12px;padding:16px;margin-bottom:16px}
+.panel .form-control,.panel .form-select{margin-bottom:8px}
+.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:12px}
+.stats b{display:block;font-size:1.5rem}.stats i{color:var(--gold);font-size:1.4rem}
+.btn-main{background:var(--sea);color:#fff}.btn-main:hover{background:#08332f;color:#fff}
+.login{max-width:380px;margin:auto}
+.turn{display:inline-grid;place-items:center;width:44px;height:44px;border-radius:50%;background:var(--gold);font-weight:700}
+.side{position:fixed;inset:0 auto 0 0;width:230px;background:#122b46;color:#fff;display:flex;flex-direction:column;padding:14px 10px;overflow-y:auto;z-index:5}
+.brand{display:flex;gap:10px;align-items:center;font-weight:700}
+.who{display:flex;gap:10px;align-items:center;background:#e5234f;border-radius:6px;padding:9px 12px;margin:16px 0 10px}
+.side nav{flex:1}.side a,.side button{display:flex;gap:12px;align-items:center;width:100%;padding:10px 12px;border:0;border-radius:6px;background:none;color:#c5d2e0;text-decoration:none}
+.side a:hover,.side a.on,.side button:hover{background:#24466b;color:#fff}
+.page{margin-left:230px;padding:0 24px}
+.toggle{position:fixed;top:10px;left:240px;z-index:6;border:1px solid #d5e3e1;background:#fff;border-radius:6px;padding:2px 9px}
+.page h1{padding-left:40px}.narrow{max-width:520px}
+.mini .side{width:64px}.mini .side span{display:none}.mini .page{margin-left:64px}.mini .toggle{left:74px}
+@media (max-width:700px){.side{width:64px}.side span{display:none}.page{margin-left:64px;padding:0 10px}.toggle{left:74px}
+.mini .side{width:230px}.mini .side span{display:inline}.mini .toggle{left:240px}}
+@media print{.no-print{display:none}.page{margin:0}}
+.entry{display:grid;grid-template-columns:1fr 1fr;gap:6px 18px;padding:24px}
+.entry label{font-weight:600;font-size:.85rem;margin:0}
+.entry .form-control,.entry .form-select{margin:6px 0 10px;padding:10px 13px;border-color:#dfe5ee;border-radius:8px}
+.entry>label:nth-of-type(odd):last-of-type,.entry>button,.entry>p,.entry>h2,.entry>div{grid-column:1/-1}
+.entry>.btn-main{background:#10172a;padding:11px;font-weight:600;border-radius:8px}
+.list-title{font-weight:700;margin-bottom:14px}
+@media (max-width:700px){.entry{grid-template-columns:1fr}.entry>label:nth-of-type(n){grid-column:1}}
